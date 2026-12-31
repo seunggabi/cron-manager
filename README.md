@@ -156,7 +156,6 @@ Enter your password when prompted, then launch the app normally.
 - **Multi-language support** - 8 languages: English, Korean, Japanese, Chinese (Simplified), German, Russian, Hindi, Portuguese (Brazil)
 - **GitHub integration** - View repository stars in-app
 - **Application menu** - Full macOS/Windows menu support
-정리했ㄷ
 ## Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=seunggabi/cron-manager&type=Date)](https://star-history.com/#seunggabi/cron-manager&Date)
